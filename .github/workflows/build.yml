@@ -65,47 +65,47 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-wpf-${{ github.sha }}-windows
-          path: YoutubeDl.Wpf/bin/Release/net10.0-windows10.0.26100.0/publish/
+          path: artifacts/publish/YoutubeDl.Wpf/release/
 
       - name: Upload YoutubeDl.Wpf artifacts for Windows ARM64
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-wpf-${{ github.sha }}-windows-arm64
-          path: YoutubeDl.Wpf/bin/Release/net10.0-windows10.0.26100.0/win-arm64/publish/
+          path: artifacts/publish/YoutubeDl.Wpf/release_win-arm64/
 
       - name: Upload YoutubeDl.Wpf artifacts for Windows x64
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-wpf-${{ github.sha }}-windows-x64
-          path: YoutubeDl.Wpf/bin/Release/net10.0-windows10.0.26100.0/win-x64/publish/
+          path: artifacts/publish/YoutubeDl.Wpf/release_win-x64/
 
       - name: Upload YoutubeDl.Wpf artifacts for Windows x86
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-wpf-${{ github.sha }}-windows-x86
-          path: YoutubeDl.Wpf/bin/Release/net10.0-windows10.0.26100.0/win-x86/publish/
+          path: artifacts/publish/YoutubeDl.Wpf/release_win-x86/
 
       # Upload YoutubeDl.LogReplay
       - name: Upload YoutubeDl.LogReplay artifacts for Windows framework-dependent
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-log-replay-${{ github.sha }}-windows
-          path: YoutubeDl.LogReplay/bin/Release/net10.0/publish/
+          path: artifacts/publish/YoutubeDl.LogReplay/release/
 
       - name: Upload YoutubeDl.LogReplay artifacts for Windows ARM64
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-log-replay-${{ github.sha }}-windows-arm64
-          path: YoutubeDl.LogReplay/bin/Release/net10.0/win-arm64/publish/
+          path: artifacts/publish/YoutubeDl.LogReplay/release_win-arm64/
 
       - name: Upload YoutubeDl.LogReplay artifacts for Windows x64
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-log-replay-${{ github.sha }}-windows-x64
-          path: YoutubeDl.LogReplay/bin/Release/net10.0/win-x64/publish/
+          path: artifacts/publish/YoutubeDl.LogReplay/release_win-x64/
 
       - name: Upload YoutubeDl.LogReplay artifacts for Windows x86
         uses: actions/upload-artifact@v7
         with:
           name: youtube-dl-log-replay-${{ github.sha }}-windows-x86
-          path: YoutubeDl.LogReplay/bin/Release/net10.0/win-x86/publish/
+          path: artifacts/publish/YoutubeDl.LogReplay/release_win-x86/

@@ -62,7 +62,7 @@ WPF GUI for [youtube-dl](https://github.com/ytdl-org/youtube-dl) and [yt-dlp](ht
 
 ## Build
 
-Prerequisites: .NET 9 SDK
+Prerequisites: .NET 11 SDK
 
 ###  Build with Release configuration
 
