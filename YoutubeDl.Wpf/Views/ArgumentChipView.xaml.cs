@@ -1,12 +1,14 @@
 ﻿using ReactiveUI;
 using ReactiveUI.Primitives;
 using ReactiveUI.Primitives.Signals;
+using ReactiveUI.SourceGenerators;
 
 namespace YoutubeDl.Wpf.Views;
 
 /// <summary>
 /// Interaction logic for ArgumentChipView.xaml
 /// </summary>
+[RegisterView]
 public partial class ArgumentChipView
 {
     public ArgumentChipView()

@@ -1,5 +1,6 @@
 ﻿using ReactiveUI;
 using ReactiveUI.Primitives;
+using ReactiveUI.SourceGenerators;
 using YoutubeDl.Wpf.Models;
 
 namespace YoutubeDl.Wpf.Views;
@@ -7,6 +8,7 @@ namespace YoutubeDl.Wpf.Views;
 /// <summary>
 /// Interaction logic for GetStartedDialogView.xaml
 /// </summary>
+[RegisterView]
 public partial class GetStartedDialogView
 {
     public GetStartedDialogView()

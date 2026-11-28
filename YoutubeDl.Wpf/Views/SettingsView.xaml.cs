@@ -3,6 +3,7 @@ using ReactiveUI;
 using ReactiveUI.Primitives;
 using ReactiveUI.Primitives.ObservableEvents;
 using ReactiveUI.Primitives.Signals;
+using ReactiveUI.SourceGenerators;
 using YoutubeDl.Wpf.Models;
 using YoutubeDl.Wpf.Utils;
 
@@ -11,6 +12,7 @@ namespace YoutubeDl.Wpf.Views;
 /// <summary>
 /// Interaction logic for Settings.xaml
 /// </summary>
+[RegisterView]
 public partial class SettingsView
 {
     public SettingsView()

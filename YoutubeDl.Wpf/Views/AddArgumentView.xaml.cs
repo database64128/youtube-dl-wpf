@@ -1,6 +1,7 @@
 ﻿using ReactiveUI;
 using ReactiveUI.Primitives;
 using ReactiveUI.Primitives.ObservableEvents;
+using ReactiveUI.SourceGenerators;
 using System.Windows.Input;
 
 namespace YoutubeDl.Wpf.Views;
@@ -8,6 +9,7 @@ namespace YoutubeDl.Wpf.Views;
 /// <summary>
 /// Interaction logic for AddArgumentView.xaml
 /// </summary>
+[RegisterView]
 public partial class AddArgumentView
 {
     public AddArgumentView()

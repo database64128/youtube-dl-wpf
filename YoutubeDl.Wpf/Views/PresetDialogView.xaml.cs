@@ -1,11 +1,13 @@
 ﻿using ReactiveUI;
 using ReactiveUI.Primitives;
+using ReactiveUI.SourceGenerators;
 
 namespace YoutubeDl.Wpf.Views;
 
 /// <summary>
 /// Interaction logic for PresetDialogView.xaml
 /// </summary>
+[RegisterView]
 public partial class PresetDialogView
 {
     public PresetDialogView()

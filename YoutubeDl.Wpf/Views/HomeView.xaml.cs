@@ -3,6 +3,7 @@ using ReactiveUI;
 using ReactiveUI.Primitives;
 using ReactiveUI.Primitives.ObservableEvents;
 using ReactiveUI.Primitives.Signals;
+using ReactiveUI.SourceGenerators;
 using System.Windows.Input;
 using System.Windows.Shell;
 using YoutubeDl.Wpf.Models;
@@ -13,6 +14,7 @@ namespace YoutubeDl.Wpf.Views;
 /// <summary>
 /// Interaction logic for Home.xaml
 /// </summary>
+[RegisterView]
 public partial class HomeView
 {
     public HomeView()
