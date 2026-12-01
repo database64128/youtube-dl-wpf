@@ -49,7 +49,7 @@
     <PackageReference Include="ReactiveUI.Primitives.ObservableEvents" Version="10.4.0" PrivateAssets="all" />
     <PackageReference Include="ReactiveUI.WPF" Version="28.1.0" />
     <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
-    <PackageReference Include="Splat.Serilog" Version="22.0.1" />
+    <PackageReference Include="Splat.Serilog" Version="22.1.1" />
   </ItemGroup>
 
   <ItemGroup>
