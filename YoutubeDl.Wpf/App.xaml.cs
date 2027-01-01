@@ -12,7 +12,6 @@ public partial class App : Application
     {
         RxAppBuilder.CreateReactiveUIBuilder()
             .WithWpf()
-            .RegisterGeneratedViews()
             .BuildApp();
     }
 }

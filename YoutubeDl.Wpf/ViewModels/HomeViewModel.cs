@@ -181,7 +181,7 @@ public partial class HomeViewModel : ReactiveObject
         var args = Environment.GetCommandLineArgs();
         if (args.Length > 1)
         {
-            _link = args[1];
+            Link = args[1];
         }
 
         SharedSettings.BackendGlobalArguments
